@@ -2,6 +2,6 @@ name: Probe
 on: workflow_dispatch
 jobs:
   p:
-    runs-on: macos-13
+    runs-on: ubuntu-latest
     steps:
-      - run: xcodebuild -version
+      - run: uname -a
